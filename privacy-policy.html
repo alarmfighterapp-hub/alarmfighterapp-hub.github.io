@@ -47,11 +47,10 @@ Contact: alarmfighter.app@gmail.com.</p>
 
 <h2>Camera and photos</h2>
 <p>The water-selfie and smile missions use your camera only while an alarm is ringing.
-In the water selfie, when you press the shutter, the app takes a single frame from the live camera feed into your
-phone's memory and checks it on the device using Google ML Kit (for example, "is there a face
-and a bottle?"). The frame is then discarded. In the smile mission, the app checks a few
-live frames per second in the same way ("is this face smiling?"), and each frame is discarded
-straight after its check.</p>
+While the mission is open, the app takes a few frames per second from the live camera feed into your
+phone's memory and checks them on the device, using Google ML Kit and an object detector built into the
+app. The water selfie asks "is there a face with a bottle or glass at the mouth?" and the smile mission
+asks "is this face smiling?". Each frame is discarded straight after its check.</p>
 <ul>
   <li>No photo file is created and nothing is added to your gallery.</li>
   <li>Images are never uploaded or sent to us or anyone else.</li>
